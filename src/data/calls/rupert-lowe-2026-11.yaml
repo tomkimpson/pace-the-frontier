@@ -1,0 +1,15 @@
+person: Rupert Lowe
+role: Leader of Restore Britain / MP
+sector: government
+country: GB
+date: 2026-11-30
+quote: Today, I am announcing that Restore Britain is calling for an internationally coordinated pause in frontier AI development
+summary: Lowe announced his party's call for an internationally coordinated pause in frontier AI development pending an independent safety review.
+notes: "Proposed by weekly agent (claude-sonnet-5-5), confidence: medium. Secondary source (National Pulse) quoting Lowe's X statement; the statement was flagged as possibly AI-generated, but posted under his name. Pause is 'pending' a safety review and is internationally coordinated; I did not treat this as a stated condition. Verify against Lowe's original X post. Relevance gate: pass. judge: include. Named MP and party leader, in a statement he posted himself, calls for an internationally coordinated pause in frontier AI development. The quote is verbatim from the article. The article says the pause is pending a safety review, but that describes the purpose of the pause and is not a condition on his support."
+source_url: https://thenationalpulse.com/2026/11/30/rupert-lowe-ai-pause-statement-flagged-ai-generated/
+source_type: post
+primary_source: false
+stance: pause
+conditional: false
+added: 2026-12-01
+verified: false
