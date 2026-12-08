@@ -1,0 +1,15 @@
+person: Elissa Slotkin
+role: U.S. Senator (D-Michigan)
+sector: government
+country: US
+date: 2026-12-07
+quote: Number one, we need to hit pause on the frontier models of AI
+summary: Slotkin called for pausing frontier AI models, pausing data centers, and pausing sensitive chip exports to China so Congress can regulate.
+notes: "Proposed by weekly agent (claude-sonnet-5-5), confidence: medium. Local news report of her video remarks; the exact recording date isn't given, so the article date (Dec 7) is used. Check the quote's capitalization on the page. Relevance gate: pass. judge: include. Sen. Slotkin, a named official, directly says in her own words that Congress needs to \"hit pause on the frontier models of AI.\" The reporter notes the pauses would last until policies are enacted. That sets how long the pause runs. It isn't a condition on her support."
+source_url: https://wwmt.com/newsletter-daily/michigans-slotkin-calls-for-pause-on-frontier-ai-data-centers-so-congress-can-regulate
+source_type: article
+primary_source: false
+stance: pause
+conditional: false
+added: 2026-12-08
+verified: false

@@ -1,0 +1,15 @@
+person: Bernie Sanders
+role: U.S. Senator (I-Vermont)
+sector: government
+country: US
+date: 2026-12-02
+quote: That is why I am speaking today on the Senate floor to demand a pause on advanced AI and a ban on superintelligence.
+summary: Sanders announced his Senate floor speech declaring AI a national emergency and demanding a pause on advanced AI and a ban on superintelligence.
+notes: "Proposed by weekly agent (claude-sonnet-5-5), confidence: medium. Quote is from Sanders's X post of Dec 2, as reproduced by ZeroHedge. The original X URL wasn't retrieved. Sanders has earlier entries, so check this isn't a duplicate of one already recorded. Relevance gate: pass. judge: include. Sanders, a named senator, states in his own words (quoted from his X post) that he is speaking on the Senate floor to demand a pause on advanced AI and a ban on superintelligence. This is a direct, unconditional call."
+source_url: https://www.zerohedge.com/political/call-me-radical-bernie-sanders-declares-ai-national-emergency-senate-floor
+source_type: post
+primary_source: false
+stance: pause
+conditional: false
+added: 2026-12-08
+verified: false
