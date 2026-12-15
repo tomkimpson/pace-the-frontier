@@ -1,0 +1,15 @@
+person: Josh Hawley
+role: U.S. Senator (R-MO)
+sector: government
+country: US
+date: 2026-12-09
+quote: We need a federal AI data center moratorium until Congress passes a bill of rights
+summary: Hawley introduced a bill for a one-year moratorium on large AI data center construction and upgrades, and said a federal moratorium is needed until ratepayer protections are enacted.
+notes: "Proposed by weekly agent (claude-sonnet-5-5), confidence: medium. Secondary source. The quote is the first half of a sentence that continues 'giving taxpayers guarantees of no rate increases'. The motive is utility costs, not AI safety, but it is an AI data-center moratorium. The bill lets compliant projects continue, and the support is conditional on the ratepayer protections. Check the Hawley press release for the full sentence. Relevance gate: unchecked. source not readable (HTTP 403); relevance not checked"
+source_url: https://letsdatascience.com/news/hawley-introduces-one-year-ai-data-center-moratorium-bill-in-b25ec17d
+source_type: legislation
+primary_source: false
+stance: moratorium
+conditional: true
+added: 2026-12-15
+verified: false
