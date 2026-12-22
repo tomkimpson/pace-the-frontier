@@ -1,0 +1,15 @@
+person: Bernie Sanders
+role: U.S. Senator (I-VT)
+sector: government
+country: US
+date: 2026-12-20
+quote: I very strongly support a pause on advanced AI and a ban on superintelligence.
+summary: Sanders told CBS Face the Nation he strongly backs pausing advanced AI and banning superintelligence.
+notes: "Proposed by weekly agent (claude-sonnet-5-5), confidence: medium. Secondary blog transcript of Face the Nation (Dec 20). IJR/BizPac/KYMA pages returned 403 so I couldn't cross-check. Confirm the quote is on the page. Sanders already has other entries; this one is a new date. Relevance gate: pass. judge: include. Sanders, a named senator, says in his own words on Face the Nation that he very strongly supports a pause on advanced AI and a ban on superintelligence. He states no condition. The interviewer's mention of a regulatory body is her framing, not his condition."
+source_url: https://theconservativetreehouse.com/blog/2026/12/20/sunday-talks-bernie-sanders-says-he-knows-your-feelings-on-ai-and-will-take-action-to-protect-you/
+source_type: interview
+primary_source: false
+stance: pause
+conditional: false
+added: 2026-12-22
+verified: false
