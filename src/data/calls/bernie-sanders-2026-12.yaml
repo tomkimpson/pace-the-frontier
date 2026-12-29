@@ -1,0 +1,15 @@
+person: Bernie Sanders
+role: U.S. Senator (I-VT)
+sector: government
+country: US
+date: 2026-12-27
+quote: We’ve got to move as aggressively as we can to pause advanced AI and ban superintelligence.
+summary: Sanders, on ABC's This Week, urged Congress to act aggressively to pause advanced AI and ban superintelligence.
+notes: "Proposed by weekly agent (claude-sonnet-5-5), confidence: medium. Secondary source (Breitbart) quoting a TV interview; apostrophe is curly in the source. Sanders is already recorded for other dates; this is a new date. Check against the ABC transcript if possible. Relevance gate: pass. judge: include. Sen. Bernie Sanders, speaking in his own words on ABC's This Week, directly calls for moving aggressively to pause advanced AI and ban superintelligence. He states no condition on that call."
+source_url: https://www.breitbart.com/politics/2026/12/27/sanders-weve-got-to-pause-advanced-ai-and-ban-superintelligence/
+source_type: interview
+primary_source: false
+stance: pause
+conditional: false
+added: 2026-12-29
+verified: false
